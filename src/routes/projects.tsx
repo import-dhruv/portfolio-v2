@@ -34,23 +34,35 @@ function Projects() {
         {projects.map((project, i) => (
           <BlurFade key={project.id} delay={i * 0.08}>
             <li>
-              <ShineBorder className="p-5 transition-transform duration-300 hover:-translate-y-0.5">
-                <a
-                  href={project.github || project.link || "#"}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-base font-medium text-foreground hover:text-foreground/70 transition-colors underline underline-offset-4 decoration-violet-400/60 hover:decoration-cyan-300"
-                >
-                  {project.title.toLowerCase()}
-                </a>
-                <p className="mt-1.5 text-sm text-foreground/80 leading-relaxed">
-                  {project.description}
-                </p>
-                {project.tags.length > 0 && (
-                  <p className="mt-2 text-xs text-muted-foreground">
-                    {project.tags.join(" · ")}
-                  </p>
+              <ShineBorder className="overflow-hidden p-0 transition-transform duration-300 hover:-translate-y-0.5">
+                {project.image && (
+                  <div className="overflow-hidden border-b border-foreground/10">
+                    <img
+                      src={project.image}
+                      alt={`${project.title} preview`}
+                      loading="lazy"
+                      className="aspect-[16/9] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+                    />
+                  </div>
                 )}
+                <div className="p-5">
+                  <a
+                    href={project.github || project.link || "#"}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-base font-medium text-foreground hover:text-foreground/70 transition-colors underline underline-offset-4 decoration-violet-400/60 hover:decoration-cyan-300"
+                  >
+                    {project.title.toLowerCase()}
+                  </a>
+                  <p className="mt-1.5 text-sm text-foreground/80 leading-relaxed">
+                    {project.description}
+                  </p>
+                  {project.tags.length > 0 && (
+                    <p className="mt-2 text-xs text-muted-foreground">
+                      {project.tags.join(" · ")}
+                    </p>
+                  )}
+                </div>
               </ShineBorder>
             </li>
           </BlurFade>

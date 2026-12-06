@@ -31,6 +31,7 @@ export const projects: Project[] = [
       "Open-source evaluation harness for long-horizon coding tasks: hermetic Docker grading, pluggable agent adapters, and verifiable graders.",
     tags: ["Python", "Docker", "LLM Evaluation", "Agents", "Pytest"],
     github: "https://github.com/import-dhruv/dynamion",
+    image: "/projects/dynamion.svg",
     featured: true,
   },
   {
@@ -48,6 +49,7 @@ export const projects: Project[] = [
     ],
     link: "https://naad-desk.vercel.app",
     github: "https://github.com/import-dhruv/naad-desk",
+    image: "/projects/naad-desk.svg",
     featured: true,
   },
 ];

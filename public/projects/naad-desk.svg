@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080d"/>
+      <stop offset="1" stop-color="#0c0b17"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0" cy="0" r="1" gradientTransform="translate(360 300) rotate(50) scale(720 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientTransform="translate(1260 640) rotate(-140) scale(720 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wave" x1="160" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="900" x2="0" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0.15"/>
+    </linearGradient>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.09"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#glowV)"/>
+  <rect width="1600" height="900" fill="url(#glowC)"/>
+
+  <!-- waveform ribbons -->
+  <g stroke="url(#wave)" stroke-linecap="round" fill="none">
+    <path d="M160 450 C 340 300, 480 600, 660 450 S 980 300, 1160 450 S 1380 600, 1440 450" stroke-width="6" stroke-opacity="0.9"/>
+    <path d="M160 450 C 340 380, 480 520, 660 450 S 980 380, 1160 450 S 1380 520, 1440 450" stroke-width="3" stroke-opacity="0.55"/>
+    <path d="M160 450 C 340 240, 480 660, 660 450 S 980 240, 1160 450 S 1380 660, 1440 450" stroke-width="2" stroke-opacity="0.35"/>
+    <path d="M160 450 C 340 520, 480 380, 660 450 S 980 520, 1160 450 S 1380 380, 1440 450" stroke-width="2" stroke-opacity="0.3"/>
+  </g>
+
+  <g filter="url(#blur)" opacity="0.6">
+    <path d="M160 450 C 340 300, 480 600, 660 450 S 980 300, 1160 450 S 1380 600, 1440 450" stroke="#8b5cf6" stroke-width="30" fill="none" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- spectrum bars -->
+  <g fill="url(#bar)">
+    <rect x="200" y="610" width="14" height="70" rx="7"/>
+    <rect x="238" y="580" width="14" height="100" rx="7"/>
+    <rect x="276" y="640" width="14" height="40" rx="7"/>
+    <rect x="314" y="540" width="14" height="140" rx="7"/>
+    <rect x="352" y="600" width="14" height="80" rx="7"/>
+    <rect x="390" y="560" width="14" height="120" rx="7"/>
+    <rect x="428" y="620" width="14" height="60" rx="7"/>
+    <rect x="466" y="590" width="14" height="90" rx="7"/>
+    <rect x="504" y="550" width="14" height="130" rx="7"/>
+    <rect x="542" y="610" width="14" height="70" rx="7"/>
+    <rect x="580" y="570" width="14" height="110" rx="7"/>
+    <rect x="618" y="630" width="14" height="50" rx="7"/>
+    <rect x="656" y="590" width="14" height="90" rx="7"/>
+    <rect x="694" y="540" width="14" height="140" rx="7"/>
+    <rect x="732" y="600" width="14" height="80" rx="7"/>
+    <rect x="770" y="560" width="14" height="120" rx="7"/>
+    <rect x="808" y="620" width="14" height="60" rx="7"/>
+    <rect x="846" y="590" width="14" height="90" rx="7"/>
+    <rect x="884" y="550" width="14" height="130" rx="7"/>
+    <rect x="922" y="610" width="14" height="70" rx="7"/>
+    <rect x="960" y="580" width="14" height="100" rx="7"/>
+    <rect x="998" y="630" width="14" height="50" rx="7"/>
+    <rect x="1036" y="590" width="14" height="90" rx="7"/>
+    <rect x="1074" y="540" width="14" height="140" rx="7"/>
+    <rect x="1112" y="600" width="14" height="80" rx="7"/>
+    <rect x="1150" y="560" width="14" height="120" rx="7"/>
+    <rect x="1188" y="620" width="14" height="60" rx="7"/>
+    <rect x="1226" y="590" width="14" height="90" rx="7"/>
+    <rect x="1264" y="550" width="14" height="130" rx="7"/>
+    <rect x="1302" y="610" width="14" height="70" rx="7"/>
+    <rect x="1340" y="580" width="14" height="100" rx="7"/>
+  </g>
+
+  <!-- desk line -->
+  <rect x="200" y="780" width="1200" height="2" rx="1" fill="#ffffff" fill-opacity="0.14"/>
+  <rect x="200" y="800" width="1200" height="1" rx="0.5" fill="#ffffff" fill-opacity="0.06"/>
+
+  <!-- mic node -->
+  <circle cx="800" cy="450" r="7" fill="#e9d5ff"/>
+  <g filter="url(#blur)" opacity="0.9">
+    <circle cx="800" cy="450" r="26" fill="#a78bfa" fill-opacity="0.45"/>
+  </g>
+</svg>

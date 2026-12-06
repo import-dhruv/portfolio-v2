@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08080d"/>
+      <stop offset="1" stop-color="#0d0b18"/>
+    </linearGradient>
+    <radialGradient id="glowV" cx="0" cy="0" r="1" gradientTransform="translate(420 720) rotate(-38) scale(760 560)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC" cx="0" cy="0" r="1" gradientTransform="translate(1240 180) rotate(140) scale(700 520)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="300" y1="650" x2="1300" y2="250" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#ffffff" fill-opacity="0.09"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#glowV)"/>
+  <rect width="1600" height="900" fill="url(#glowC)"/>
+
+  <!-- pipeline graph -->
+  <g stroke="url(#edge)" stroke-width="2" stroke-opacity="0.55">
+    <path d="M330 610 L560 470 L790 550 L1010 380 L1250 300"/>
+    <path d="M560 470 L640 690 L900 720 L1010 380"/>
+    <path d="M790 550 L900 720"/>
+  </g>
+
+  <g>
+    <circle cx="330" cy="610" r="10" fill="#8b5cf6"/>
+    <circle cx="560" cy="470" r="8" fill="#a78bfa"/>
+    <circle cx="790" cy="550" r="8" fill="#7dd3fc"/>
+    <circle cx="1010" cy="380" r="12" fill="#22d3ee"/>
+    <circle cx="1250" cy="300" r="7" fill="#67e8f9"/>
+    <circle cx="640" cy="690" r="7" fill="#a78bfa"/>
+    <circle cx="900" cy="720" r="9" fill="#22d3ee"/>
+  </g>
+
+  <!-- node halos -->
+  <g filter="url(#blur)" opacity="0.75">
+    <circle cx="330" cy="610" r="26" fill="#8b5cf6" fill-opacity="0.5"/>
+    <circle cx="1010" cy="380" r="30" fill="#22d3ee" fill-opacity="0.45"/>
+    <circle cx="900" cy="720" r="22" fill="#22d3ee" fill-opacity="0.35"/>
+  </g>
+
+  <!-- container cards -->
+  <g>
+    <rect x="250" y="190" width="250" height="150" rx="18" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="280" y="222" width="92" height="10" rx="5" fill="#8b5cf6" fill-opacity="0.85"/>
+    <rect x="280" y="248" width="170" height="8" rx="4" fill="#ffffff" fill-opacity="0.28"/>
+    <rect x="280" y="268" width="140" height="8" rx="4" fill="#ffffff" fill-opacity="0.18"/>
+    <rect x="280" y="300" width="54" height="16" rx="8" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-opacity="0.5"/>
+
+    <rect x="1100" y="520" width="250" height="150" rx="18" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="1130" y="552" width="70" height="10" rx="5" fill="#22d3ee" fill-opacity="0.85"/>
+    <rect x="1130" y="578" width="160" height="8" rx="4" fill="#ffffff" fill-opacity="0.28"/>
+    <rect x="1130" y="598" width="120" height="8" rx="4" fill="#ffffff" fill-opacity="0.18"/>
+    <rect x="1130" y="630" width="54" height="16" rx="8" fill="#8b5cf6" fill-opacity="0.22" stroke="#8b5cf6" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- check marks -->
+  <g stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+    <path d="M700 250 l14 14 l26 -30"/>
+    <path d="M760 250 l14 14 l26 -30"/>
+  </g>
+  <g stroke="#8b5cf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8">
+    <path d="M420 760 l14 14 l26 -30"/>
+  </g>
+</svg>
