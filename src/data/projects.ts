@@ -49,7 +49,7 @@ export const projects: Project[] = [
     ],
     link: "https://naad-desk.vercel.app",
     github: "https://github.com/import-dhruv/naad-desk",
-    image: "/projects/naad-desk.svg",
+    image: "/projects/naad-desk.png",
     featured: true,
   },
   {
