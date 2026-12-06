@@ -52,6 +52,17 @@ export const projects: Project[] = [
     image: "/projects/naad-desk.svg",
     featured: true,
   },
+  {
+    id: 6,
+    title: "ai research university",
+    description:
+      "Research operating system for learning AI from first principles: a sequenced curriculum of 900 concept nodes, 853 projects, and 1,987 analyzed papers, with derivations, practical labs, and an experiment studio.",
+    tags: ["Next.js", "TypeScript", "React", "Research", "Education"],
+    link: "https://ai-research-university.vercel.app",
+    github: "https://github.com/import-dhruv/ai-research-university",
+    image: "/projects/ai-research-university.png",
+    featured: true,
+  },
 ];
 
 /**
